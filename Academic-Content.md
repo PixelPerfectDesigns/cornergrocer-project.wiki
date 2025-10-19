@@ -254,28 +254,28 @@ private:
 
 ### CS210 Project Three Grading Criteria
 
-#### Functionality (40 points) - **Expected: Full Credit**
+#### Functionality
 - ✅ Program compiles without errors
 - ✅ All menu options work correctly
 - ✅ Input validation prevents crashes
 - ✅ File operations handle errors gracefully
 - ✅ Output formats are professional and readable
 
-#### Code Quality (30 points) - **Expected: Full Credit**
+#### Code Quality
 - ✅ Proper indentation and formatting
 - ✅ Meaningful variable and function names
 - ✅ Appropriate comments explaining complex logic
 - ✅ No unused variables or dead code
 - ✅ Consistent coding style throughout
 
-#### Algorithm Implementation (20 points) - **Expected: Full Credit**
+#### Algorithm Implementation
 - ✅ Efficient data structure choice (std::map)
 - ✅ Optimal search algorithm (O(log n))
 - ✅ Proper STL usage
 - ✅ Memory management best practices
 - ✅ Performance-conscious design decisions
 
-#### Documentation (10 points) - **Expected: Full Credit**
+#### Documentation
 - ✅ Professional header comments
 - ✅ Function documentation with parameters
 - ✅ Inline comments for complex sections
